@@ -6,7 +6,7 @@ import re
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
-from concepts import CONCEPTS, DATA
+from concepts import CONCEPTS, DATA, SET
 from corpora import ROOT, chunks, read
 
 # Candidates that no model had to supply: from mined glosses, spelling variants seen in the
@@ -53,6 +53,10 @@ EXTRA = {
     "e01": ["isbitaal", "cisbitaal", "cusbitaal"],
     "e08": ["garoonka diyaaradaha", "gegida diyaaradaha", "gagida diyaaradaha", "madaar", "airport"],
 }
+if SET == "science":
+    from science_refs import EXTRA, HEAD, TEXT  # noqa: F811
+else:
+    HEAD, TEXT = {}, {}
 UPPER = {"ai": "AI", "dna": "DNA", "nlp": "NLP"}
 SUFF = r"(?:['’\-]?(?:ka|ga|ha|ta|da|ku|gu|hu|tu|du|kii|gii|tii|dii|kiisa|teeda|yo|yada|yaal|ye|yaha))?"
 
@@ -74,6 +78,18 @@ def base(w):
     return w[:-2] if len(w) >= 5 and w[-2:] in ("ka", "ga", "ta", "da", "ha") else w
 
 
+def stem(b):
+    """Science run: allow cimilo/cimilada, meere/meeraha, xagal/xagasha and any apostrophe."""
+    lit, r = b, re.escape(b)
+    if len(b) >= 4 and b[-1] in "eo":
+        lit, r = b[:-1], re.escape(b[:-1]) + "[eoa]"
+    elif len(b) >= 5 and b[-1] == "l":
+        lit, r = b[:-1], re.escape(b[:-1]) + "(?:l|sh)"
+    if "'" in b:
+        lit, r = max(lit.split("'"), key=len), r.replace("'", "['’‘`]?")
+    return lit, r
+
+
 def compile_term(t):
     parts, lits = [], []
     for w in t.split():
@@ -81,10 +97,11 @@ def compile_term(t):
             parts.append(UPPER[w] + SUFF)
             continue
         b = base(w)
-        lits.append(b)
-        parts.append(re.escape(b) + (r"\w{0,4}(?:['’\-](?:ka|ga|ha|ta|da|ku|gu))?" if len(b) >= 5 else SUFF))
+        lit, rx = stem(b) if SET == "science" else (b, re.escape(b))
+        lits.append(lit)
+        parts.append(rx + (r"\w{0,4}(?:['’\-](?:ka|ga|ha|ta|da|ku|gu))?" if len(b) >= 5 else SUFF))
     flags = re.I if not any(w in UPPER for w in t.split()) else 0
-    pat = re.compile(r"(?<![\w])" + r"[\s\-]+".join(p if flags else (p if p[:2] in ("AI", "DN", "NL") else f"(?i:{p})") for p in parts) + r"(?!\w)", flags)
+    pat = re.compile(r"(?<![\w])" + (r"[\s\-]*" if SET == "science" else r"[\s\-]+").join(p if flags else (p if p[:2] in ("AI", "DN", "NL") else f"(?i:{p})") for p in parts) + r"(?!\w)", flags)
     return pat, (max(lits, key=len) if lits else None)
 
 
@@ -104,6 +121,10 @@ def candidates():
         out[cid][norm(en)].add("english")
         for t in EXTRA.get(cid, []):
             out[cid][norm(t)].add("mined")
+        for t in HEAD.get(cid, []):
+            out[cid][norm(t)].add("dict")
+        for t in TEXT.get(cid, []):
+            out[cid][norm(t)].add("dicttext")
     return out
 
 
@@ -168,7 +189,8 @@ if __name__ == "__main__":
                          "fw2_docs": n["fineweb2"][t], "fw2_sites": len(sites[t]),
                          "somali_sites": len(sites[t].keys() & somali),
                          "somali_docs": sum(v for x, v in sites[t].items() if x in somali),
-                         "somali_samples": [(a, b) for a, b in pool_.items() if a in somali][:12], "wiki": n["wikipedia"][t],
+                         "somali_samples": (lambda q: rng.sample(q, min(10, len(q))))(sorted((a, b) for a, b in pool_.items() if a in somali)),
+                         "other_samples": {c: (lambda q: rng.sample(q, min(6, len(q))))(sorted({b for _, b in samples[(c, t)]})) for c in ("somaliweb_v1", "wikipedia", "qor")}, "wiki": n["wikipedia"][t],
                          "qor": n["qor"][t], "samples": ex})
     (DATA / "counts.json").write_text(json.dumps({"docs": docs, "rows": rows}, ensure_ascii=False, indent=1))
     print(dict(docs), len(TERMS), "terms")

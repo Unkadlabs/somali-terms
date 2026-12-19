@@ -1,0 +1,237 @@
+concepts with a term, of 25 per field
+  dictionary       {'biology': 21, 'chemistry': 23, 'physics': 24, 'maths': 22, 'earth': 22, 'medicine': 23} 135
+  web_in_use       {'biology': 18, 'chemistry': 12, 'physics': 18, 'maths': 16, 'earth': 21, 'medicine': 25} 110
+  web_established  {'biology': 14, 'chemistry': 8, 'physics': 14, 'maths': 12, 'earth': 20, 'medicine': 23} 91
+  somaliweb_v1     {'biology': 22, 'chemistry': 21, 'physics': 18, 'maths': 22, 'earth': 21, 'medicine': 25} 129
+  wikipedia        {'biology': 22, 'chemistry': 20, 'physics': 18, 'maths': 21, 'earth': 23, 'medicine': 21} 125
+  qor              {'biology': 5, 'chemistry': 4, 'physics': 9, 'maths': 6, 'earth': 15, 'medicine': 8} 47
+not in use on Somali sites: [('photosynthesis', 'habka cunto samaynta dhirta', 1.0, 'dict:footoosintasis'), ('enzyme', 'insaym', 2.0, 'dict:insaym'), ('cell membrane', 'unug xuub', 2.0, 'dict:xuub balaasmeed'), ('species', 'sinji', 0.0, 'dict:-'), ('pollination', 'faxlid', 1.0, 'dict:faxlid'), ('respiration', 'neefsi', 0.0, 'dict:neefsasho/neefsi'), ('food chain', 'silsiladda cuntada', 4.0, 'dict:silsilad cunto'), ('molecule', 'moolikiyuul', 3.0, 'dict:moolikiyuul'), ('chemical element', 'walax', 0.0, 'dict:curiye'), ('base', 'beys', 3.4, 'dict:beys'), ('electron', 'elektroon', 0.0, 'dict:elektaroon'), ('neutron', 'nuyuutaroon', 2.0, 'dict:niyuuratoon'), ('ion', 'ayoon', 2.0, 'dict:ayoon'), ('isotope', 'isku god', 1.0, 'dict:isku god'), ('periodic table', 'jadwalka mendeleev', 1.0, 'dict:tusaal kalgalka'), ('chemical bond', 'xiriirka kimikada', 0.0, 'dict:dabar'), ('nitrogen', 'naytarojiin', 4.0, 'dict:naytarojiin'), ('solution', 'xalka', 0.0, 'dict:milan'), ('catalyst', 'xawliye', 0.0, 'dict:-'), ('oxidation', 'oksaydh', 2.0, 'dict:ogsidhayn'), ('force', 'xoojin', 0.0, 'dict:xoog'), ('voltage', 'xoogga korontada', 3.4, 'dict:kayd faraq'), ('electrical resistance', 'rezistans', 0.0, 'dict:caabbin'), ('pressure', 'dulqaad', 0.0, 'dict:cadaadis'), ('reflection', 'soo celin', 0.0, 'dict:-'), ('power', 'xoog', 0.0, 'dict:awood'), ('inertia', 'xoogga nuugista', 0.0, 'dict:wahsi'), ('fraction', 'qeyb', 0.0, 'dict:jajab'), ('circle', 'wareeg', 0.0, 'dict:goobo'), ('volume', 'mugga', 0.0, 'dict:mug'), ('perimeter', 'wareegga', 0.0, 'dict:wareeg'), ('radius', 'dhexroor badh', 1.0, 'dict:gacan'), ('division', 'qeybin', 0.0, 'dict:isuqaybin/qaybin'), ('variable', 'kala duwanaanshe', 0.0, 'dict:doorsoome'), ('function', 'fansaar', 1.0, 'dict:fansaar'), ('prime number', 'tiro aan qaybsami karin', 1.0, 'dict:-'), ('solar system', 'nidaamka qorraxda', 3.0, 'dict:bah cadceed'), ('orbit', 'wareeg', 0.0, 'dict:-'), ('telescope', 'telescoob', 1.0, 'dict:-'), ('fossil', 'lafo', 0.0, 'dict:foosil')]
+no dictionary headword: ['tissue', 'evolution', 'species', 'biodiversity', 'chemical reaction', 'catalyst', 'reflection', 'percentage', 'probability', 'prime number', 'galaxy', 'orbit', 'telescope', 'immune system', 'nervous system']
+in neither: ['species', 'catalyst', 'reflection', 'prime number', 'orbit', 'telescope']
+
+ claude-opus-5-5 {'neither': 101, 'both': 201, 'dict only': 83, 'web only': 65} supported 349
+   biology {'neither': 24, 'both': 30, 'dict only': 9, 'web only': 12} supported 51
+   chemistry {'both': 21, 'dict only': 23, 'web only': 11, 'neither': 20} supported 55
+   physics {'dict only': 10, 'both': 35, 'web only': 9, 'neither': 21} supported 54
+   maths {'dict only': 26, 'both': 29, 'web only': 9, 'neither': 11} supported 64
+   earth {'dict only': 11, 'neither': 20, 'both': 36, 'web only': 8} supported 55
+   medicine {'both': 50, 'web only': 16, 'neither': 5, 'dict only': 4} supported 70
+   says rarely_used {'neither': 23}
+   says widely_used {'both': 158, 'neither': 18, 'dict only': 28, 'web only': 25}
+   says sometimes_used {'dict only': 55, 'both': 43, 'neither': 60, 'web only': 40}
+   same term 3 times: 112
+
+ claude-sonnet-5-5 {'neither': 164, 'both': 159, 'web only': 67, 'dict only': 60} supported 286
+   biology {'neither': 30, 'both': 28, 'web only': 11, 'dict only': 6} supported 45
+   chemistry {'neither': 42, 'dict only': 13, 'web only': 9, 'both': 11} supported 33
+   physics {'dict only': 9, 'both': 28, 'web only': 15, 'neither': 23} supported 52
+   maths {'both': 18, 'dict only': 18, 'web only': 13, 'neither': 26} supported 49
+   earth {'both': 29, 'dict only': 10, 'web only': 6, 'neither': 30} supported 45
+   medicine {'both': 45, 'web only': 13, 'dict only': 4, 'neither': 13} supported 62
+   says sometimes_used {'neither': 110, 'web only': 37, 'dict only': 35, 'both': 16}
+   says widely_used {'both': 141, 'web only': 30, 'neither': 32, 'dict only': 25}
+   says my_own_suggestion {'neither': 9, 'both': 1}
+   says rarely_used {'neither': 13, 'both': 1}
+   same term 3 times: 90
+b01 cell | dict unug (92) | best unugyo 110 | unug* o3s3 92
+b02 gene | dict hiddoside (2) | best hiddo 62 | hiddo side* o3s0 0 ; jiin o0s3 0
+b03 chromosome | dict koromosoom (10) | best koromosoom 10 | koromosoom* o3s3 10
+b04 photosynthesis | dict footoosintasis (0) | best habka cunto samaynta dhirta 1 | fotosintesis o2s3 1 ; sameysiga cuntada ee dhirta o1s0 0
+b05 protein | dict borootiin (21) | best borotiin 96 | borotiin* o3s3 96
+b06 bacteria | dict bakteeriya (166) | best bakteeriyo 195 | bakteeriya* o3s2 166 ; bakteeriyo* o0s1 195
+b07 virus | dict fayras/fiirus (241) (4) | best fayras 241 | fayras* o3s3 241
+b08 enzyme | dict insaym (2) | best insaym 2 | anzaym o1s0 0 ; enzaym o1s3 0 ; ensaym o1s0 2
+b09 cell nucleus | dict bu' (50) | best bu' 50 | nukleyes o0s1 0 ; bu'da unugga o3s0 7 ; xuddun o0s1 0 ; xudunta unugga o0s1 1
+b10 cell membrane | dict xuub balaasmeed (0) | best unug xuub 2 | xuubka unugga o3s3 1
+b11 tissue | dict - | best unugyo 146 | unugyo o0s2 146 ; nudo o3s0 39 ; unug o0s1 46
+b12 evolution | dict - | best tadawur 7 | isbeddel o3s1 0 ; kobcid o0s1 0 ; isbeddelka noolaha o0s1 0
+b13 ecosystem | dict habdhis deegaan (1) | best bay'ad 63 | deegaan nool o1s0 0 ; nidaamka deegaanka o0s3 6 ; deegaan nooleed o2s0 0
+b14 species | dict - | best sinji 0 | nooc o3s2 0 ; noole o0s1 0
+b15 fungus | dict fangi (4) | best fangas 32 | fangas o3s2 32 ; fungus o0s1 11
+b16 pollination | dict faxlid (1) | best faxlid 1 | bacrimin o3s0 0 ; ubaxbeel o0s2 0 ; abuur ka o0s1 0
+b17 respiration | dict neefsasho/neefsi (0) (0) | best neefsi 0 | neefsasho* o3s3 0
+b18 digestion | dict dheefshiid (75) | best dheef shiidka 140 | dheefshiid* o3s3 75
+b19 reproduction | dict taran/tarmid (229) (11) | best taran 229 | taranka* o2s2 92 ; taran* o1s1 229
+b20 heredity | dict hidde/hiddo/dhaxal (0) (0) (87) | best dhaxal 87 | dhaxal side o1s0 2 ; dhaxal* o0s3 87 ; dhaxal wadaag o2s0 0
+b21 vertebrate | dict lafdhabarley (5) | best laf dhabarle 9 | xayawaan laf dhabarle o0s2 2 ; lafdhabarley* o3s0 5 ; xayawaan laf dhabar leh o0s1 0
+b22 mammal | dict naasley (35) | best naasley 35 | naasley* o3s0 35 ; naasleyde o0s1 24 ; naasleyda* o0s2 32
+b23 parasite | dict dulin (71) | best dulin 71 | cayayaan dulsaar o0s1 1 ; dulin* o3s2 71
+b24 biodiversity | dict - | best kala duwanaanshaha noolaha 14 | kala duwanaanshaha noolaha o3s1 14 ; noocyada nolosha o0s2 1
+b25 food chain | dict silsilad cunto (4) | best silsiladda cuntada 4 | silsiladda cuntada* o3s3 4
+k01 atom | dict atam (12) | best atam 12 | atam* o3s0 12 ; atoom o0s2 0 ; atom o0s1 14
+k02 molecule | dict moolikiyuul (3) | best moolikiyuul 3 | molikiyuul* o3s1 3 ; molikuyuul o0s2 3
+k03 chemical element | dict curiye (0) | best walax 0 | curiye* o3s3 0
+k04 chemical compound | dict iskudhis (17) | best isku dhis 38 | isku dhis* o3s1 38 ; xarxar kiimiko o0s1 0 ; kaladhexaad o0s1 0
+k05 chemical reaction | dict - | best falgal kiimiko 12 | falgal kiimiko o3s2 12 ; isdhexgal kimiyaad o0s1 0
+k06 acid | dict asiidh (21) | best aashito 93 | aashito o3s1 93 ; aasiid o0s1 4 ; aysid o0s1 10
+k07 base | dict beys (3) | best beys 3 | beys* o3s1 3 ; salka o0s1 0 ; baase o0s1 0
+k08 salt | dict cusbo/milix (0) (160) | best milix 160 | cusbo* o2s3 0 ; milix* o1s0 160
+k09 electron | dict elektaroon (0) | best elektroon 0 | elektaroon* o3s2 0 ; electaroon o0s1 0
+k10 proton | dict borotoon (5) | best borotoon 5 | borotoon* o2s1 5 ; borootoon* o1s0 0 ; protoon o0s1 0 ; brooton o0s1 0
+k11 neutron | dict niyuuratoon (0) | best nuyuutaroon 2 | niyuutroon o2s0 0 ; neutroon o0s2 0 ; niyuutaroon o1s0 2 ; neytoroon o0s1 0
+k12 ion | dict ayoon (2) | best ayoon 2 | ayoon* o3s3 2
+k13 isotope | dict isku god (1) | best isku god 1 | isotoob o3s3 0
+k14 periodic table | dict tusaal kalgalka (0) | best jadwalka mendeleev 1 | shaxda xilliyeed o0s1 0 ; shaxda xilliyeedka o2s0 0 ; jadwalka perioodhka o0s1 0 ; jadwalka xilliyeed o0s1 0 ; shaxda curiyeyaasha o1s0 0
+k15 chemical bond | dict dabar (0) | best xiriirka kimikada 0 | isku xidhka kiimikada o1s0 0 ; isku xirka kimikada o0s1 0 ; xiriirka kiimikada o1s0 0 ; isku xirka kiimikada o0s2 0 ; xidhiidh kiimiko o1s0 0
+k16 oxygen | dict ogsajiin (63) | best oksijiin 87 | ogsijiin o3s0 78 ; oksijiin o0s3 87
+k17 hydrogen | dict haydarojiin (9) | best haydarojiin 9 | haydarojiin* o3s3 9
+k18 carbon | dict kaarboon (34) | best kaarboon 34 | kaarboon* o3s2 34 ; karboon* o0s1 9
+k19 nitrogen | dict naytarojiin (4) | best naytarojiin 4 | nitarojiin o1s0 0 ; nitrojiin o0s3 2 ; naytarojiin* o2s0 4
+k20 solution | dict milan (0) | best xalka 0 | xal o0s2 0 ; milan* o3s0 0 ; dhalaal o0s1 0
+k21 mixture | dict iskujir (2) | best isku darka 34 | isku dar o2s0 34 ; isku dhaf o1s1 0 ; isku darka o0s1 34 ; isku dhex yaal o0s1 0
+k22 catalyst | dict - | best xawliye 0 | kataalisto o0s1 0 ; kiciye o2s0 0 ; katalayst o0s1 0 ; kaatalayst o0s1 0 ; dedejiye o1s0 0
+k23 oxidation | dict ogsidhayn (0) | best oksaydh 2 | oksaydhayn o0s1 0 ; ogsideyn o1s0 0 ; oksaydheyn o1s2 0 ; oksideyshan o1s0 0
+k24 metal | dict bir (70) | best bir 70 | bir* o3s3 70
+k25 evaporation | dict uumibax (6) | best uumiga 30 | uumi bax* o3s0 9 ; uumi baxid o0s3 0
+p01 force | dict xoog (0) | best xoojin 0 | xoog* o3s3 0
+p02 energy | dict tamar (418) | best tamar 418 | tamar* o3s3 418
+p03 mass | dict cuf (14) | best culays 138 | cuf* o3s2 14 ; cufis o0s1 0
+p04 weight | dict culays/miisaan (138) (81) | best culeys 138 | miisaan* o3s2 81 ; culeys o0s1 138
+p05 gravity | dict cuf isjiidad (16) | best cuf is jiidad 30 | cuf o0s3 28 ; cuf is jiidad* o2s0 30 ; cufisjiid o1s0 8
+p06 speed | dict xawaare (341) | best xawaare 341 | xawaare* o3s3 341
+p07 velocity | dict keynaan (0) | best xawaare 244 | xawaare o3s3 244
+p08 acceleration | dict karaar (14) | best karaar 14 | dardargelin o1s3 0 ; xawaare kordhin o2s0 0
+p09 electricity | dict koronto/danab (434) (0) | best korontada 541 | koronto* o3s3 434
+p10 electric current | dict qulqul (0) | best korontada 300 | socodka korontada o2s0 0 ; kareenta korontada o0s1 0 ; koronto o1s0 145 ; hirarka korontada o0s1 0 ; kurent o0s1 0
+p11 voltage | dict kayd faraq (0) | best xoogga korontada 3 | fooltayn o1s1 0 ; fooltéej o2s0 0 ; fooltaash o0s1 0 ; foolteeji o0s1 0
+p12 electrical resistance | dict caabbin (0) | best rezistans 0 | iska caabin o1s0 0 ; iska caabbin korontada o0s3 0 ; iska caabbin o2s0 0
+p13 magnet | dict birlab (12) | best birlab 12 | magnaad o0s2 0 ; birlab* o3s0 12 ; magnaadis o0s1 0
+p14 pressure | dict cadaadis (0) | best dulqaad 0 | cadaadis* o3s3 0
+p15 temperature | dict heerkul (176) | best heerkulka 176 | heerkul* o3s0 176 ; heerkulka* o0s3 176
+p16 heat | dict kul/kulayl (188) (69) | best kul 188 | kulayl* o2s3 69 ; kul* o1s0 188
+p17 friction | dict islis (1) | best xoqid 9 | xoog xoqid o3s0 0 ; xoqid o0s3 9
+p18 density | dict cufnaan (11) | best cufnaan 11 | cufnaan* o3s2 11 ; cufnaanta* o0s1 6
+p19 wave | dict hir/mawjad (0) (0) | best mowjado 135 | mowjad o1s2 39 ; mawj o1s0 0 ; mawjad* o1s0 0 ; hirar o0s1 116
+p20 light | dict iftiin (125) | best iftiin 125 | iftiin* o3s3 125
+p21 lens | dict bikaaco (5) | best muraayad 209 | muraayad o3s2 209 ; cadasad o0s1 1
+p22 reflection | dict - | best soo celin 0 | milicsi o3s1 0 ; link o0s1 0 ; dhaadheer o0s1 0
+p23 power | dict awood (0) | best xoog 0 | awood* o3s3 0
+p24 inertia | dict wahsi (0) | best xoogga nuugista 0 | cinjirnimo o1s0 0 ; dabci sooc o0s1 0 ; iniishiya o1s0 0 ; inersiya o0s1 0 ; cillan o1s0 0 ; xoogga nuugista o0s1 0
+p25 radiation | dict shucaac/kaahfalid (99) (0) | best shucaac 99 | shucaac* o3s3 99
+m01 equation | dict isle'eg (9) | best isle'eg 9 | isle'eg* o3s3 9
+m02 fraction | dict jajab (0) | best qeyb 0 | jajab* o3s3 0
+m03 percentage | dict - | best boqolkiiba 716 | boqolkiiba o3s3 716
+m04 triangle | dict saddex xagal (35) | best saddex xagal 35 | saddex xagal* o3s0 35 ; saddex gees o0s1 10 ; saddex geesle o0s2 2
+m05 circle | dict goobo (0) | best wareeg 0 | goobo* o3s3 0
+m06 square | dict laba jibbaarane/afargees (1) (12) | best laba jibbaar 26 | labajibbaarane* o2s0 1 ; afargeesle siman o0s1 0 ; afargees le'eg o0s1 0 ; afargees* o1s0 12 ; labajibbaaran* o0s1 1
+m07 rectangle | dict laydi (0) | best afar gees 17 | leydi o2s3 0 ; laydi* o1s0 0
+m08 angle | dict xagal (40) | best xagasha 50 | xagal* o3s2 40 ; gees o0s1 0
+m09 area | dict bed (101) | best baaxad 180 | bed* o3s0 101 ; cabbir o0s1 43 ; baaxad o0s1 180 ; dherer o0s1 0
+m10 volume | dict mug (0) | best mugga 0 | mug* o3s0 0 ; mugga* o0s3 0
+m11 perimeter | dict wareeg (0) | best wareegga 0 | wareeg* o3s3 0
+m12 diameter | dict dhexroor (22) | best dhexroor 22 | dhexroor* o3s3 22
+m13 radius | dict gacan (0) | best dhexroor badh 1 | gacan* o3s0 0 ; radiyaas o0s1 0 ; radius o0s2 2
+m14 addition | dict isugeyn (77) | best isku dar 234 | isku darka o2s1 100 ; isugeyn* o1s1 77 ; isku daris o0s1 1
+m15 subtraction | dict kalaggoyn (0) | best kala goyn 35 | kalagoyn* o1s0 0 ; jarid o0s1 0 ; isku dhimis o1s0 0 ; jaris o0s2 0 ; kala goyn* o1s0 35
+m16 multiplication | dict iskudhufasho (2) | best dhufasho 34 | isku dhufasho* o3s3 11
+m17 division | dict isuqaybin/qaybin (0) (0) | best qeybin 0 | qaybin* o3s3 0
+m18 average | dict celcelis (196) | best celceliska 294 | celcelis* o3s3 196
+m19 probability | dict - | best suurtagalnimo 102 | suurtagalnimo o3s0 102 ; suurtagal o0s3 70
+m20 algebra | dict aljebra (7) | best aljabra 8 | aljebra* o2s0 7 ; aljabra o1s3 8
+m21 geometry | dict joometeri (1) | best handasad 5 | joometari o3s0 0 ; joomatari o0s3 2
+m22 variable | dict doorsoome (0) | best kala duwanaanshe 0 | doorsoome* o3s2 0 ; kala duwanaanshe o0s1 0
+m23 function | dict fansaar (1) | best fansaar 1 | function o0s1 0 ; shaqo o2s2 0 ; fansaar* o1s0 1
+m24 prime number | dict - | best tiro aan qaybsami karin 1 | tiro mutuxan o3s0 0 ; tiro koob o0s3 0
+m25 graph | dict garaaf (60) | best garaaf 60 | garaaf* o3s3 60
+g01 planet | dict meere (0) | best meeraha 75 | meere* o3s1 0 ; meeraha* o0s2 75
+g02 star | dict xiddig (0) | best xidig 164 | xiddig* o3s3 0
+g03 galaxy | dict - | best galaxi 5 | galaksi o3s0 2 ; galaxi o0s1 5 ; galaxy o0s2 0
+g04 solar system | dict bah cadceed (3) | best nidaamka qorraxda 3 | habka qorraxda o1s0 0 ; nidaamka qorraxda o2s3 3
+g05 universe | dict koon (102) | best koonka 123 | koon* o3s0 102 ; koonka* o0s3 123
+g06 orbit | dict - | best wareeg 0 | meeraha o1s0 0 ; wareeg o0s3 0 ; meeris o2s0 0
+g07 eclipse | dict dayaxmadoobaad/qorraxmadoobaad (9) (6) | best dayax madoobaad 65 | madoobaad o2s1 21 ; dayax madow o0s1 1 ; dayaxgub o0s1 0 ; qorrax madoobaad* o1s0 34
+g08 satellite | dict dayaxgacmeed (42) | best dayax 224 | dayax gacmeed* o3s0 196 ; satalaayt o0s1 5 ; satalayt o0s2 41
+g09 telescope | dict - | best telescoob 1 | telescoob o1s3 1 ; telefoskoob o1s0 0 ; telefisgoob o1s0 0
+g10 earthquake | dict dhulgariir (184) | best dhul gariir 376 | dhulgariir* o3s3 184
+g11 volcano | dict folkaano (24) | best foolkaane 29 | foolkaane* o2s0 29 ; foolkaano* o0s3 24 ; volkaano o1s0 3
+g12 atmosphere | dict gibil/jawi (17) (0) | best hawo 106 | jawi* o2s0 0 ; cimilada o0s1 0 ; hawada o1s1 0 ; jawiga* o0s1 0
+g13 climate | dict cimilo (254) | best cimilada 423 | cimilo* o3s3 254
+g14 drought | dict abaar (858) | best abaar 858 | abaar* o3s3 858
+g15 erosion | dict carroguur/rifan (2) (0) | best nabaad guur 60 | nabaad guur o3s1 60 ; duqayn o0s1 0 ; carro goyn o0s1 0
+g16 mineral | dict macdan (198) | best macdan 198 | macdan* o3s3 198
+g17 rock | dict dhadhaab/dhagax (84) (298) | best dhagax 298 | dhagax* o3s3 298
+g18 fossil | dict foosil (0) | best lafo 0 | lafo dhagax o1s0 0 ; fosil* o0s2 0 ; lafo o1s0 0 ; fossil* o0s1 2 ; lafo dhagaxeed o1s0 0
+g19 equator | dict dhulbare/dhulbar/badhe (18) (29) (0) | best dhulbar 29 | dhulbaraha* o3s0 25 ; khatka dhulbuuxa o0s1 0 ; khatka sinaanta o0s1 0 ; equator o0s1 0
+g20 latitude | dict lool (54) | best loolka 54 | loolka* o3s0 54 ; ooga o0s1 0 ; khadka ballaadhka o0s1 0 ; xariijimaha ballaadhka o0s1 0
+g21 longitude | dict dhig (0) | best loolka 22 | dhig* o3s0 0 ; dhidibka o0s3 0
+g22 continent | dict qaarad (606) | best qaaradda 1010 | qaarad* o3s3 606
+g23 ocean | dict badweyn (442) | best badda 693 | badweyn* o3s3 442
+g24 groundwater | dict biyo dhuleed (3) | best biyaha dhulka 44 | biyaha dhulka hoostiisa o3s0 43 ; biyo hoostaad o0s2 0 ; biyo hoosaad o0s1 0
+g25 humidity | dict huur (68) | best huur 68 | qoyaan o3s1 0 ; huurada* o0s2 0
+d01 immune system | dict - | best difaaca jirka 140 | nidaamka difaaca jidhka o0s2 7 ; difaaca jirka o1s0 140 ; habdhiska difaaca jirka o2s0 14 ; difaaca jidhka o0s1 69
+d02 infection | dict caabuq (279) | best caabuq 279 | caabuq* o3s2 279 ; infekshan o0s1 81
+d03 vaccine | dict tallaal (272) | best talaal 306 | tallaal* o3s3 272
+d04 malaria | dict duumo (179) | best duumo 179 | duumo* o3s2 179 ; jadeecada o0s1 0
+d05 tuberculosis | dict qaaxo (223) | best qaaxo 223 | qaaxo* o3s3 223
+d06 cancer | dict kansar (286) | best kansar 286 | kansar* o3s3 286
+d07 diabetes | dict kaadimacaan/sonkorow (6) (83) | best sonkorow 83 | sonkorow* o3s3 83
+d08 anaemia | dict dhiigyari/dhiigyaraan (15) (8) | best dhiig yaraan 42 | dhiig yaraan* o1s2 42 ; dhiig yari* o2s1 41
+d09 hormone | dict hormoon (129) | best hormoon 129 | hoormoon* o2s0 47 ; hormoon* o1s3 129
+d10 vitamin | dict faytamiin/fitamiin (66) (90) | best fitamiin 90 | fiitamiin* o3s1 63 ; fitamiin* o0s2 90
+d11 kidney | dict kelli (52) | best kalyo 175 | kelli* o2s2 52 ; kelyo o1s1 162
+d12 liver | dict beer (250) | best beer 250 | beer* o3s3 250
+d13 lung | dict sambab (243) | best sambab 243 | sambab* o3s1 243 ; sanbab* o0s2 91
+d14 heart | dict wadne (173) | best wadne 173 | wadne* o3s3 173
+d15 brain | dict maskax (283) | best maskax 283 | maskax* o3s3 283
+d16 artery | dict halbowle (0) | best xidid 111 | xidid dhiig o1s0 55 ; halbowle* o2s3 0
+d17 vein | dict aroore/xidid (0) (56) | best xidid 56 | xididka dhiigga o0s2 14 ; xidid* o3s1 56
+d18 nervous system | dict - | best habdhiska dareenka 14 | habdhiska dareenka o3s0 14 ; habdhiska dareemayaasha o0s1 1 ; dhaqdhaqaaqa dareemayaasha o0s1 0 ; habdhiska dareemaha o0s1 2
+d19 skeleton | dict qalfoof (76) | best qalfoof 76 | qalfoof* o3s0 76 ; lafdhabarta o0s1 0 ; lafdhabar o0s2 0
+d20 muscle | dict muruq (171) | best murqo 211 | murqo o2s0 211 ; muruq* o0s2 171 ; murq o1s0 7 ; murqaan o0s1 0
+d21 diagnosis | dict cudur aqoonsi (2) | best ogaansho cudur 19 | ogaanshaha cudurka o1s0 19 ; baaritaan o2s2 0 ; baadhitaan o0s1 0
+d22 symptom | dict astaan (0) | best calaamad 159 | calaamad o1s2 159 ; astaan* o2s1 0
+d23 epidemic | dict safmar (241) | best safmar 241 | cudur faafa o3s1 142 ; faafidda cudur o0s1 0 ; fayraska o0s1 0
+d24 inflammation | dict holac/barar (0) (118) | best bararka 118 | barar* o3s1 118 ; bararka* o0s2 118
+d25 antibiotic | dict jeermidile (2) | best antibiyootik 21 | antibayootig o3s0 3 ; antibayootik o0s3 5
+
+state by field {'biology': {'in use': 18, 'word itself hardly found': 4, 'common word, science meaning not seen': 3}, 'chemistry': {'in use': 12, 'word itself hardly found': 7, 'common word, science meaning not seen': 6}, 'physics': {'common word, science meaning not seen': 6, 'in use': 18, 'word itself hardly found': 1}, 'maths': {'in use': 16, 'common word, science meaning not seen': 9}, 'earth': {'in use': 21, 'word itself hardly found': 2, 'common word, science meaning not seen': 2}, 'medicine': {'in use': 25}}
+  common word, science meaning not seen ['species', 'pollination', 'respiration', 'chemical element', 'base', 'electron', 'chemical bond', 'solution', 'catalyst', 'force', 'electrical resistance', 'pressure', 'reflection', 'power', 'inertia', 'fraction', 'circle', 'volume', 'perimeter', 'radius', 'division', 'variable', 'function', 'prime number', 'orbit', 'fossil']
+  word itself hardly found ['photosynthesis', 'enzyme', 'cell membrane', 'food chain', 'molecule', 'neutron', 'ion', 'isotope', 'periodic table', 'nitrogen', 'oxidation', 'voltage', 'solar system', 'telescope']
+in any corpus 141 any source 149 none: ['catalyst']
+dictionary only: ['pollination', 'electron', 'force', 'voltage', 'electrical resistance', 'power', 'inertia', 'perimeter']
+claude-opus-5-5 gives a dictionary word at least once for 101 of 135
+claude-sonnet-5-5 gives a dictionary word at least once for 83 of 135
+no main answer is the dictionary word; (x) = not in their other terms either:
+   cell nucleus ["bu'"] 
+   cell membrane ['xuub balaasmeed'] (x)
+   ecosystem ['habdhis deegaan'] (x)
+   fungus ['fangi'] (x)
+   pollination ['faxlid'] (x)
+   isotope ['isku god'] (x)
+   periodic table ['tusaal kalgalka'] (x)
+   chemical bond ['dabar'] (x)
+   mixture ['iskujir'] 
+   velocity ['keynaan'] (x)
+   acceleration ['karaar'] (x)
+   electric current ['qulqul'] (x)
+   voltage ['kayd faraq'] (x)
+   electrical resistance ['caabbin'] 
+   friction ['islis'] (x)
+   lens ['bikaaco'] (x)
+   inertia ['wahsi'] (x)
+   solar system ['bah cadceed'] (x)
+   erosion ['carroguur', 'rifan'] 
+   groundwater ['biyo dhuleed'] (x)
+   diagnosis ['cudur aqoonsi'] (x)
+   epidemic ['safmar'] 
+   antibiotic ['jeermidile'] (x)
+cut 3 concepts in use 116 {'o': 355, 's': 292}
+cut 5 concepts in use 110 {'o': 349, 's': 286}
+cut 10 concepts in use 101 {'o': 343, 's': 268}
+cut 20 concepts in use 91 {'o': 331, 's': 261}
+
+=== counting loanword spelling variants as the dictionary word
+ claude-opus-5-5 {'neither': 83, 'both': 205, 'dict only': 101, 'web only': 61} supported 367
+   biology {'neither': 19, 'both': 30, 'dict only': 14, 'web only': 12} supported 56
+   chemistry {'both': 24, 'dict only': 30, 'web only': 8, 'neither': 13} supported 62
+   physics {'dict only': 10, 'both': 35, 'web only': 9, 'neither': 21} supported 54
+   maths {'dict only': 31, 'both': 30, 'web only': 8, 'neither': 6} supported 69
+   earth {'dict only': 12, 'neither': 19, 'both': 36, 'web only': 8} supported 56
+   medicine {'both': 50, 'web only': 16, 'neither': 5, 'dict only': 4} supported 70
+ claude-sonnet-5-5 {'dict only': 89, 'both': 167, 'neither': 135, 'web only': 59} supported 315
+   biology {'dict only': 12, 'both': 28, 'neither': 24, 'web only': 11} supported 51
+   chemistry {'dict only': 30, 'neither': 25, 'web only': 4, 'both': 16} supported 50
+   physics {'dict only': 9, 'both': 28, 'web only': 15, 'neither': 23} supported 52
+   maths {'both': 21, 'dict only': 24, 'web only': 10, 'neither': 20} supported 55
+   earth {'both': 29, 'dict only': 10, 'web only': 6, 'neither': 30} supported 45
+   medicine {'both': 45, 'web only': 13, 'dict only': 4, 'neither': 13} supported 62
