@@ -52,6 +52,23 @@ Supported means the dictionary has it for that concept, or Somali websites use i
 The three expectations written beforehand held: medicine best and chemistry worst (maths was second
 worst), the dictionary ahead of the web in chemistry, physics and maths, and Opus ahead of Sonnet.
 
+## Agreement between sources
+
+Added after the results, for the research figure. Data: `agreement.json`, made by `scripts/agreement.py`.
+Each row: of the terms that source gives, the share also found in the other source.
+
+| | Dictionary | FineWeb-2 | SomaliWeb v1 | Wikipedia | Qor | Opus | Sonnet |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| Opus (450 answers) | 63% | 70% | 69% | 69% | 23% | | 67% |
+| Sonnet (450 answers) | 49% | 61% | 58% | 57% | 23% | 61% | |
+| Dictionary (135 concepts) | | 77% | 75% | 71% | 24% | 75% | 61% |
+
+Here every corpus gets one test: the meaning was confirmed in at least one sampled sentence. That is
+why FineWeb-2 covers 129 concepts here and 110 under the stricter 5-site test above. The dictionary has no
+headword for 15 concepts, so 90% is the most a model can match. Counting loanword spellings,
+Opus is 68% and Sonnet 57%. The dictionary row counts a concept if any one of its headwords, or
+any of a model's 3 answers, matches, so it is not the same measure as the model rows.
+
 ## Limits
 
 - **"Not in use" does not mean missing.** Of the 40 concepts below the line, 26 are cases where the

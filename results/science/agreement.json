@@ -1,0 +1,222 @@
+{
+ "agreement": {
+  "opus": {
+   "dictionary": [
+    284,
+    450
+   ],
+   "sonnet": [
+    303,
+    450
+   ],
+   "web": [
+    313,
+    450
+   ],
+   "somaliweb_v1": [
+    312,
+    450
+   ],
+   "wikipedia": [
+    310,
+    450
+   ],
+   "qor": [
+    103,
+    450
+   ]
+  },
+  "sonnet": {
+   "dictionary": [
+    219,
+    450
+   ],
+   "opus": [
+    276,
+    450
+   ],
+   "web": [
+    274,
+    450
+   ],
+   "somaliweb_v1": [
+    260,
+    450
+   ],
+   "wikipedia": [
+    256,
+    450
+   ],
+   "qor": [
+    103,
+    450
+   ]
+  },
+  "dictionary": {
+   "opus": [
+    101,
+    135
+   ],
+   "sonnet": [
+    83,
+    135
+   ],
+   "web": [
+    104,
+    135
+   ],
+   "somaliweb_v1": [
+    101,
+    135
+   ],
+   "wikipedia": [
+    96,
+    135
+   ],
+   "qor": [
+    33,
+    135
+   ]
+  }
+ },
+ "coverage": {
+  "biology": {
+   "dictionary": 21,
+   "web": 23,
+   "somaliweb_v1": 22,
+   "wikipedia": 22,
+   "qor": 5,
+   "opus_dict": [
+    39,
+    75
+   ],
+   "opus_any": [
+    62,
+    75
+   ],
+   "sonnet_dict": [
+    34,
+    75
+   ],
+   "sonnet_any": [
+    59,
+    75
+   ]
+  },
+  "chemistry": {
+   "dictionary": 23,
+   "web": 20,
+   "somaliweb_v1": 21,
+   "wikipedia": 20,
+   "qor": 4,
+   "opus_dict": [
+    44,
+    75
+   ],
+   "opus_any": [
+    66,
+    75
+   ],
+   "sonnet_dict": [
+    24,
+    75
+   ],
+   "sonnet_any": [
+    50,
+    75
+   ]
+  },
+  "physics": {
+   "dictionary": 24,
+   "web": 19,
+   "somaliweb_v1": 18,
+   "wikipedia": 18,
+   "qor": 9,
+   "opus_dict": [
+    45,
+    75
+   ],
+   "opus_any": [
+    59,
+    75
+   ],
+   "sonnet_dict": [
+    37,
+    75
+   ],
+   "sonnet_any": [
+    54,
+    75
+   ]
+  },
+  "maths": {
+   "dictionary": 22,
+   "web": 19,
+   "somaliweb_v1": 22,
+   "wikipedia": 21,
+   "qor": 6,
+   "opus_dict": [
+    55,
+    75
+   ],
+   "opus_any": [
+    69,
+    75
+   ],
+   "sonnet_dict": [
+    36,
+    75
+   ],
+   "sonnet_any": [
+    58,
+    75
+   ]
+  },
+  "earth": {
+   "dictionary": 22,
+   "web": 23,
+   "somaliweb_v1": 21,
+   "wikipedia": 23,
+   "qor": 15,
+   "opus_dict": [
+    47,
+    75
+   ],
+   "opus_any": [
+    68,
+    75
+   ],
+   "sonnet_dict": [
+    39,
+    75
+   ],
+   "sonnet_any": [
+    58,
+    75
+   ]
+  },
+  "medicine": {
+   "dictionary": 23,
+   "web": 25,
+   "somaliweb_v1": 25,
+   "wikipedia": 21,
+   "qor": 8,
+   "opus_dict": [
+    54,
+    75
+   ],
+   "opus_any": [
+    73,
+    75
+   ],
+   "sonnet_dict": [
+    49,
+    75
+   ],
+   "sonnet_any": [
+    64,
+    75
+   ]
+  }
+ }
+}
