@@ -93,6 +93,9 @@ any of a model's 3 answers, matches, so it is not the same measure as the model 
 - **"Not supported" does not mean wrong.** A fair loanword in a different spelling can miss.
   Counting loanword spellings as the dictionary word gives Opus 367 and Sonnet 315 of 450,
   and lifts Sonnet's chemistry from 33 to 50. Part of its gap is spelling.
+- A longer phrase that contains the dictionary word is a miss, such as bu'da unugga for bu' (cell
+  nucleus). Counting the 9 Opus and 6 Sonnet answers like this moves dictionary matches from 63% to
+  65% and from 49% to 50%. Found after the results, while making the word sheet.
 - One dictionary, one editorial tradition. A word in it may not be what schools use today.
 - Dictionary matches were entered by Claude from the definitions. No native speaker has
   checked them.
