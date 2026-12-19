@@ -34,6 +34,21 @@ Supported means the dictionary has it for that concept, or Somali websites use i
 | Medicine | 70 | 62 |
 | **All 450** | **349 (78%)** | **286 (64%)** |
 
+## The dictionary
+
+*Qaamuuska Af-Soomaaliga*, edited by Annarita Puglielli and Cabdalla Cumar Mansuur, Centro Studi
+Somali, Universita degli Studi Roma Tre. Roma TrE-Press, Rome, 2012. ISBN 978-88-97524-02-1.
+Archive record: http://hdl.handle.net/2307/2621 (it lists the publisher as Nuova Cultura; the book's
+own copyright page says Roma TrE-Press, which we follow).
+
+We read it from a text copy on Hugging Face, `haajidheere/Somali-Dictionary`, whose page does not name
+the book. We identified it by comparing with the archive's letter K file: 97.6% of its 8-word runs
+are in our copy, including its printed page number 505. Only letter K was compared.
+
+Licence: the archive gives CC BY-NC-ND 3.0 Italy; the Hugging Face copy says CC BY 4.0. We follow
+the archive: cite it, quote single words, and never republish the dictionary text or train on it
+without asking the publisher.
+
 ## Findings
 
 1. **Somali has science words.** 135 of 150 concepts have a dictionary headword, and 149 of 150
