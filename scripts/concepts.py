@@ -67,3 +67,15 @@ CONCEPTS = [
     ("e10", "control", "tea", "a hot drink made from leaves"),
 ]
 assert len(CONCEPTS) == 60 and len({c[0] for c in CONCEPTS}) == 60
+
+# SET=science switches every script to the 150 school-science concepts.
+import os
+from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parent.parent
+SET = os.environ.get("SET", "")
+DATA, RESULTS = _ROOT / "data" / SET, _ROOT / "results" / SET
+if SET == "science":
+    from concepts_science import CONCEPTS  # noqa: F811
+    DATA.mkdir(exist_ok=True, parents=True)
+    RESULTS.mkdir(exist_ok=True, parents=True)

@@ -12,10 +12,10 @@ from pathlib import Path
 
 import anthropic
 
-from concepts import CONCEPTS
+from concepts import CONCEPTS, DATA
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data/answers.jsonl"
+OUT = DATA / "answers.jsonl"
 MODELS = ["claude-opus-5-5", "claude-sonnet-5-5"]
 PRICE = {"claude-opus-5-5": (4.0, 20.0), "claude-sonnet-5-5": (2.0, 10.0)}
 SAMPLES = 3

@@ -1,7 +1,7 @@
 """Put the counts, the model answers and the reference sources side by side."""
 import json, re, sys
 from collections import Counter, defaultdict
-from concepts import CONCEPTS
+from concepts import CONCEPTS, DATA
 from count_terms import norm, ROOT
 
 LEVEL = lambda s: "established" if s >= 20 else "in use" if s >= 5 else "rare" if s >= 1 else "not found"
@@ -10,9 +10,9 @@ try:
 except ImportError:
     OTHER_MEANING = {}
 
-C = json.loads((ROOT / "data/counts.json").read_text())
+C = json.loads((DATA / "counts.json").read_text())
 row = {(r["id"], r["term"]): r for r in C["rows"]}
-ans = [json.loads(l) for l in (ROOT / "data/answers.jsonl").read_text().splitlines()]
+ans = [json.loads(l) for l in (DATA / "answers.jsonl").read_text().splitlines()]
 name = {c[0]: c[2] for c in CONCEPTS}; group = {c[0]: c[1] for c in CONCEPTS}
 
 def level(cid, t):

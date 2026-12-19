@@ -6,7 +6,7 @@ import re
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
-from concepts import CONCEPTS
+from concepts import CONCEPTS, DATA
 from corpora import ROOT, chunks, read
 
 # Candidates that no model had to supply: from mined glosses, spelling variants seen in the
@@ -91,7 +91,7 @@ def compile_term(t):
 def candidates():
     """concept id -> {term: set of where it came from}"""
     out = defaultdict(lambda: defaultdict(set))
-    for line in (ROOT / "data/answers.jsonl").read_text().splitlines():
+    for line in (DATA / "answers.jsonl").read_text().splitlines():
         r = json.loads(line)
         m = "opus" if "opus" in r["model"] else "sonnet"
         a = r["answer"]
@@ -153,8 +153,8 @@ if __name__ == "__main__":
             for t, v in ex.items():
                 samples[(corpus, t)] += v
     somali = {x for x in total if total[x] >= 20 and ctx[x] / total[x] >= 0.2 and not x.startswith("so.")}
-    (ROOT / "data/sites.json").write_text(json.dumps({x: [total[x], ctx[x]] for x in total}))
-    (ROOT / "data/term_sites.json").write_text(json.dumps(sites))
+    (DATA / "sites.json").write_text(json.dumps({x: [total[x], ctx[x]] for x in total}))
+    (DATA / "term_sites.json").write_text(json.dumps(sites))
     print(len(total), "sites,", len(somali), "Somali-focused, holding", sum(total[x] for x in somali), "of", sum(total.values()), "pages")
     rng = random.Random(0)
     rows = []
@@ -170,5 +170,5 @@ if __name__ == "__main__":
                          "somali_docs": sum(v for x, v in sites[t].items() if x in somali),
                          "somali_samples": [(a, b) for a, b in pool_.items() if a in somali][:12], "wiki": n["wikipedia"][t],
                          "qor": n["qor"][t], "samples": ex})
-    (ROOT / "data/counts.json").write_text(json.dumps({"docs": docs, "rows": rows}, ensure_ascii=False, indent=1))
+    (DATA / "counts.json").write_text(json.dumps({"docs": docs, "rows": rows}, ensure_ascii=False, indent=1))
     print(dict(docs), len(TERMS), "terms")

@@ -6,7 +6,7 @@ import re
 from collections import defaultdict
 from multiprocessing import Pool
 
-from concepts import CONCEPTS
+from concepts import CONCEPTS, DATA
 from corpora import ROOT, chunks, read
 
 EXTRA = {
@@ -68,5 +68,5 @@ if __name__ == "__main__":
         out[cid].append({"side": side, "phrase": phrase, "n": n, "sites": len(sites)})
     for v in out.values():
         v.sort(key=lambda r: (-r["sites"], -r["n"]))
-    (ROOT / "data/glosses.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (DATA / "glosses.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print({c[2]: sum(r["n"] for r in out.get(c[0], [])) for c in CONCEPTS})
