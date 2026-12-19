@@ -1,0 +1,60 @@
+sites holding each term, by rule (share of Somali pages, min pages)
+  (0, 1) 15966 {'garaad macmal': 33, 'sirdoon macmal': 157, 'caqli macmal': 29, 'barashada mashiinka': 74, 'barashada qoto dheer': 30, 'shabakad neerfaha': 28}
+  (0.1, 20) 1474 {'garaad macmal': 16, 'sirdoon macmal': 15, 'caqli macmal': 7, 'barashada mashiinka': 3, 'barashada qoto dheer': 0, 'shabakad neerfaha': 1}
+  (0.2, 20) 1408 {'garaad macmal': 16, 'sirdoon macmal': 15, 'caqli macmal': 6, 'barashada mashiinka': 1, 'barashada qoto dheer': 0, 'shabakad neerfaha': 1}
+  (0.4, 20) 1313 {'garaad macmal': 15, 'sirdoon macmal': 14, 'caqli macmal': 5, 'barashada mashiinka': 1, 'barashada qoto dheer': 0, 'shabakad neerfaha': 1}
+  (0.6, 20) 1140 {'garaad macmal': 10, 'sirdoon macmal': 13, 'caqli macmal': 3, 'barashada mashiinka': 1, 'barashada qoto dheer': 0, 'shabakad neerfaha': 0}
+  (0.2, 100) 676 {'garaad macmal': 15, 'sirdoon macmal': 15, 'caqli macmal': 5, 'barashada mashiinka': 1, 'barashada qoto dheer': 0, 'shabakad neerfaha': 1}
+pages by crawl year, Somali-focused: {'2013': 27173, '2014': 15283, '2015': 7736, '2016': 10743, '2017': 74147, '2018': 95465, '2019': 100962, '2020': 101806, '2021': 168670, '2022': 104000, '2023': 101203, '2024': 48929}
+  garaad macmal Somali-focused {'2017': 1, '2018': 2, '2019': 1, '2020': 1, '2021': 1, '2022': 2, '2023': 37, '2024': 6} | other {'2021': 4, '2022': 12, '2023': 6, '2024': 2}
+  sirdoon macmal Somali-focused {'2019': 1, '2020': 2, '2021': 4, '2023': 7, '2024': 3} | other {'2017': 1, '2018': 4, '2019': 8, '2020': 28, '2021': 134, '2022': 181, '2023': 127, '2024': 42}
+  caqli macmal Somali-focused {'2017': 1, '2018': 1, '2019': 1, '2020': 2, '2021': 7, '2022': 4, '2023': 5} | other {'2020': 1, '2021': 44, '2022': 30, '2023': 8}
+  barashada mashiinka Somali-focused {'2023': 1} | other {'2017': 1, '2018': 9, '2019': 14, '2020': 22, '2021': 128, '2022': 130, '2023': 49, '2024': 18}
+
+## chatbot 6
+   goobjoog.com | yo maskac macmal ah oo garaadka lagu kobciyo, ama barnaamijka kale ee Chatbot oo ah barnaamij lagu hagaajiyo tallaabooyinka ku biirista iyo iska diiwaangelinta iyo kal
+   dhacdo.net | asriga ah waxay macaamiisheeda u soo kordhisay Adeegyada cusub eDahab chatbot & Safar Taxi Chatbot. Waa adeegyo u sahlaya macaamiisha in ay ku dalban karaan kuna iibsa
+   geeska.net | tahay magaalada London ayaa shaaca ka qaadday in ay samaysay adeeggan Chatbots oo ku shaqaynaya qaybta farrimaha gaarka ah ee Facebook (Messenger), waxa aanu qofka ka c
+   somalisan.net | aa ay ka warbiyeen muhiimada ay bulshada u leeyihiin adeegyada Edahab chatbot oo loo adeegsan karo qaab whatisapp ahaana kaasi oo waxna ka sarifan karto ku iibsan kart
+   reegaay.com | abahooda, waxa aadna u wada-sheekaysan kartaan qaab-fariin-qoraaleed (Chatbot), asiga oo ku siinaayo falcelin uu dhisay (generate). Waxa ay tani dhalisay in ay ciriiri
+   caasimada.net | honada Waxaan sidoo kale soo kordhinay adeegyada kaabe, keydso,eDahab Chatbot waxaa intaas sii dheer inan xarigii 2aad ee internet ah kaasoo badda hoostiisa mara oo aa
+
+## hannaan xisaabeed 12
+   horseedmedia.net | a mas’uul ka ah samaynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+   opm.gov.so | a mas’uul ka ah samaynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+   hadalsame.com | ayaa xogaha kumanaan kiis oo hobseed ah, waxaana iyaga oo adeegsanaya hannaan xisaabeedka algorithm, ay go’aamin doonaan hobseed aan biyo days lahayn. FIFA ayaa sidoo kale doonays
+   radiomuqdisho.net | a mas’uul ka ah sameynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+   wardoon.net | a mas’uul ka ah samaynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+   allgalgaduud.net | a mas’uul ka ah samaynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+   bandhige.com | guddoonsiisay Maareeyaha Kaydka Haamaha Shidaalka iyagoo ku maamuusay hannaan-xisaabeedka caalamiga ah ee laga hirgeliyey Kaydka Haamaha Shidaalka halkaas oo arday Jaamacadda Camm
+   caasimada.net | aga sheego dhihi mayno siddee wax la inooga sheegay.? Waxaan leenahay hannaan xisaabeed qoran, wax waliba na ay ku cad yihiin, tillaabo kastaba iyadoo aanu mugdi ku jirin ayaa l
+   sntv.so | a mas’uul ka ah samaynta iyo maaraynta lacagta dalka, ka shaqaysiinta hannaanka xisaabeed ee dalka, abuuridda hannaanka bixinta lacagta oo midaysan iyo Isku dubba rididda qorshaha
+
+## muuqaal been abuur 28
+   somaliweyn.org | ada xukuumadda Soomaaliya ayaa sheegay in Baraha Bulsahda uu ku arkay muuqaal been abuur ah oo dano siyaasadeed laga leeyahay si loo qal-qal-geliyo imtixaanka Qaranka ee Dugsiga
+   axadletimes.com | ga ah iyo dalal shisheeye, ayna u adeegsatay baahinta dukumentiyo iyo muuqaalo been abuur ah. Qatar ayaa horey sidan oo kale waxaa taageeridda argagixisada ugu eedeeyey dalalka Sa
+   starfm.co.ke | eyay ka dib markii uu adeegga amniga Morocco ku eedeyay inay sameyeen muuqaal been abuur ah oo ka turjumayay in qaab aan habboonayn uu ula macaamilay haweeney xaas ah.
+   goboladaradio.net | kusoo oogtay nin lagu eedeeyay in uu sameeyay isla markaana baahiyay muuqaalkii been abuurka ahaa ee ku saabsanaa madaxweynaha Nigeria Buhari oo xaas labaad guursanayo. Muuqaalka aya
+   somaligov.net | a imtixaanka dugsiyada sare ee dalka. Waxaan baraha bulshada ku arkay muuqaal been abuur ah oo dano siyaasadeed laga leeyahay si loo qal-qal-geliyo imtixaanka Qaranka ee Dugsiga
+   radiomuqdisho.net | iga ee Gobolka Banaadir Maxamed Cabdullaahi Tuulax mar uu ka hadlayay muuqaalo been abuur ah oo ay soo saareen maleeshiyaad Al-Shabaab baraha bulshada, kaasi oo ay ku doonayeen in
+   somaliland1991.wordpress.com | Halkan ka daawo muuqaalo been abuura ah oo ay Tv- dawladda taakta daran federaalka ay ku been abuurayaan in muuqaalo video ah
+   idilnews.com | ha u shaqeysa Ruto ‘inay jabsadeen qalabka uu isticmaalo guddiga ayna muuqaallo been abuur ah ku beddeleen kuwa dhabta ah oo muujinaya foomamka natiijada goobaha cod bixinta, taaso
+   wargane.com | 018 MOST POPULAR Somaliland: Hay’adda IOM Oo Somaliland Ka Diyaarisay Muuqaalo Been Abuur Ah Oo Wax Loogu Dhimayo Sumcadda Dalka May 5, 2016 Somaliland: Xukuumadda oo Digniin Adag
+
+## aqoonsiga wajiga 9
+   xaqiiqonews.com | sidoo kale bilaabay isticmaalka tiknoolajiyadan, iyagoo isticmaalaya aqoonsiga wajiga si ay u oggolaadaan isticmaalayaasha in ay bixiyaan wejigooda halkii ay bixin lahaayeen k
+   geeska.net | ilayska magaalada Xian ee dalka China oo isticmaalayey teknoolajiyada aqoonsiga wajiga iyaga oo barbar dhigaya muuqaalka sawirro laga hayey carruurnimadiisii intii aan la afduu
+   wargeyskadawan.com | sida ay BBC xaqiijisay. BBC ayaa xaqiijintan u isticmaashay software aqoonsiga wajiyada markaasi oo is barbar dhig ay ku sameysay sawirrada la yaqaan ee sarkaalkan Jamhuuriyadda
+   ceelbarafonline.com | acay Itoobiya Imaaraatka”Soomaaliya Maxay Ka Hayeen Oo Horumarin ah “ aqoonsiga Wajiga ee Facebook oo dacwad laga keenay Madaxweyen M/Farmajo”Waxa uu Ka Dhuunta Xaalada Siyasad
+   ayaamaha.com | a Arbacadii u sheegtay Reuters in Ukraine ay adeegsanaysa software-ka aqoonsiga wajiga si ay u aqoonsato meydadka askarta Ruushka ee dhintay si ay ugu wargeliyaan qoysaskooda..
+   gabiley.net | ale duwan laga tusay isla sawiradaasi, markastana waa ay aqoonsadaan. Aqoonsiga wajiyada waxa ay idaha kala mid yihiin dameeraha, iyo daanyeerada.Waxase ay cilmi baarayaasha in a
+   caasimada.net | ista iyo sixidda xogta (deduplication) ayadooloo adeegsanayo nidaamka aqoonsiga wajiga codbixiyaha(face recognition). - Waxaa la soo saarayaadiiwaanka rasmiga ah ee loo adeegsa
+   idilnews.com | a Arbacadii u sheegtay Reuters in Ukraine ay adeegsanaysa software-ka aqoonsiga wajiga si ay u aqoonsato meydadka askarta Ruushka ee dhintay si ay ugu wargeliyaan qoysaskooda.
+   edu.goobjoog.com | do ee Kishmir Hill oo ka hadashay adeeggan cusub ayaa tiri: “Adeeggan aqoonsiga wajiga ee Facebook waxa uu noqotay mid awood badan, waxa uu awoodaa inuu wajigaaga aqoonsado, sa
+
+## cod been abuur 5
+   qaranimo.com | maalida ee beenta ka caada dhigtay ayaa dhawaan waxa ay soo daabaceen cod been abuur ah oo ay ka sameeyay Sheekh Shariif C/nuur ayagoo ku daray been abuuro kale oo dhankooda
+   dhamaysnews.com | a lagu waxyeelo Dhanka kale siyaasi siciid cilmi rooble ayaa samaynta codka been abuurka ah ku eedeeyay ...Read More » Hargeysa (DHN)- Xukuummadda Somaliland ayaa Sheegtay in aan
+   solaportal.com | RIL 2018 SolaPortal oo og shaqsiyada CALLASOW ayaa waxay ka difaacday COD BEEN ABUUR ah oo isaga laga sameeyay. Ugu dambeyn shabakada SolaPortal waxay idin xaqiijineysaa in a
+   hadalsame.com | aliya, Francisco Madeira. Waxaa ka daran inaysan xitaa ku doodin inuu codku been abuur ahaa iwm, taasoo u ekaysiin lahayd dad leh ”dembi ma gelin”, balse waxay taa biddaalkeeda
+   somalimidnimo.com | ay shirqoolkii sheekh Shible! Sheekh Umal wuxuu fatwada ku dhisay waa cod been-abuur ah oo wiilkuu sheegayo ama khasab looga duubay ama waa mid ka mid ah PIS-ta oo iska dhiga
