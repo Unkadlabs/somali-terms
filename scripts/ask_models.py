@@ -46,12 +46,14 @@ SCHEMA = {
 
 
 def load_key():
-    """Uses the key the founder set up for the lab's Claude studies, in place."""
-    if os.environ.get("ANTHROPIC_API_KEY"):
-        return
-    for line in (ROOT.parent / "unkad-qor-context/.env").read_text().splitlines():
-        if line.startswith("ANTHROPIC_API_KEY="):
-            os.environ["ANTHROPIC_API_KEY"] = line.split("=", 1)[1].strip().strip("\"'")
+    """The key comes from the environment, or from a .env file in the repo root (never committed)."""
+    env = ROOT / ".env"
+    if not os.environ.get("ANTHROPIC_API_KEY") and env.exists():
+        for line in env.read_text().splitlines():
+            if line.startswith("ANTHROPIC_API_KEY="):
+                os.environ["ANTHROPIC_API_KEY"] = line.split("=", 1)[1].strip().strip("\"'")
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        raise SystemExit("Set ANTHROPIC_API_KEY first.")
 
 
 def main():

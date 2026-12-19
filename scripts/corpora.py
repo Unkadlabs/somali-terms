@@ -1,13 +1,15 @@
 """Read each corpus in chunks as (text, website) pairs. Web and Qor are never merged."""
 
 import json
+import os
 from pathlib import Path
 from urllib.parse import urlparse
 
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parent.parent
-V2 = ROOT.parent / "SomaliWeb_v2/data/raw"
+# Folder holding web/fineweb2/0.parquet and sowiki_clean.txt. See README, "Data".
+V2 = Path(os.environ.get("WEB_DATA", ROOT.parent / "SomaliWeb_v2/data/raw"))
 
 
 def site(url):

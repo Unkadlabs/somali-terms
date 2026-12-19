@@ -3,3 +3,8 @@ data/
 .venv/
 __pycache__/
 .DS_Store
+node_modules/
+figure/fonts/
+figure/package-lock.json
+sheet.html
+figure/fig-science-agreement-so.png

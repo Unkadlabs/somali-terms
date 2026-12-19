@@ -1,0 +1,2 @@
+anthropic==2.10.0
+pyarrow==25.0.1
